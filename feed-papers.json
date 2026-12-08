@@ -1,10 +1,56 @@
 {
-  "generatedAt": "2026-12-07T18:36:59.443Z",
-  "papers": [],
+  "generatedAt": "2026-12-08T17:44:52.697Z",
+  "papers": [
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "publishedAt": "2026-12-08T15:42:49.000Z",
+      "summary": "把中国智算实战经验带向全球"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "publishedAt": "2026-12-08T15:31:18.000Z",
+      "summary": "站到人与AI第一次交换意图的入口"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "publishedAt": "2026-12-08T10:33:26.000Z",
+      "summary": "就在明天，不见不散！"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "publishedAt": "2026-12-08T08:12:21.000Z",
+      "summary": "守护从终端到边缘的核心数据资产"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "publishedAt": "2026-12-08T05:59:40.000Z",
+      "summary": "87美元搓出复杂3D大作"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "publishedAt": "2026-12-08T02:58:28.000Z",
+      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
+    }
+  ],
   "stats": {
-    "paperItems": 0
-  },
-  "errors": [
-    "papers: QbitAI: fetch failed"
-  ]
+    "paperItems": 6
+  }
 }
