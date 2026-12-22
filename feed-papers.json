@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-21T14:24:55.691Z",
+  "generatedAt": "2026-12-22T13:34:55.036Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518200.html",
-      "publishedAt": "2026-12-20T13:21:15.000Z",
-      "summary": "模型与硬件的协同边界，正在被重新定义"
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "publishedAt": "2026-12-22T11:40:54.000Z",
+      "summary": "WALL-B具身通用模型撑起复杂任务"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "url": "https://www.qbitai.com/2026/12/518186.html",
-      "publishedAt": "2026-12-20T13:10:09.000Z",
-      "summary": "从算得更少转向硬件代价最小"
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "url": "https://www.qbitai.com/2026/12/518830.html",
+      "publishedAt": "2026-12-22T09:50:34.000Z",
+      "summary": "纯电续航1100km"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "url": "https://www.qbitai.com/2026/12/518072.html",
-      "publishedAt": "2026-12-20T12:53:41.000Z",
-      "summary": "俄罗斯方块专治顶级AI"
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "publishedAt": "2026-12-22T06:31:15.000Z",
+      "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "url": "https://www.qbitai.com/2026/12/518024.html",
-      "publishedAt": "2026-12-20T12:47:42.000Z",
-      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员"
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "url": "https://www.qbitai.com/2026/12/518770.html",
+      "publishedAt": "2026-12-22T06:18:37.000Z",
+      "summary": "宝马紧急回应"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518027.html",
-      "publishedAt": "2026-12-20T09:23:58.000Z",
-      "summary": "科学大模型正在突破人类感知极限"
+      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "publishedAt": "2026-12-22T05:49:31.000Z",
+      "summary": "Token 用得起，也用得放心"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-      "url": "https://www.qbitai.com/2026/12/518025.html",
-      "publishedAt": "2026-12-20T09:19:59.000Z",
-      "summary": "一方客厅养一方机器人，专治买完吃灰"
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "publishedAt": "2026-12-22T05:18:11.000Z",
+      "summary": "本来只是查个小漏洞，结果一路追到了1996年"
     }
   ],
   "stats": {
