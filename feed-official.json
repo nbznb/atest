@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-12-28T15:42:59.751Z",
-  "official": [
-    {
-      "source": "official",
-      "sourceName": "USTC News",
-      "title": "【合肥晚报】“悟空”搜寻神秘粒子获进展",
-      "url": "https://news.ustc.edu.cn/info/1056/97411.htm",
-      "publishedAt": null,
-      "summary": "12月25日，记者从中国科学技术大学获悉，由我国暗物质粒子探测卫星“悟空”号首席科学家、中国科大常进院士领导的科研团队，利用“悟空”号十年在轨观测数据，在轻质量分数电荷粒子搜寻方面取得重要进展，进一步缩小了这类神秘粒子可能存在的范围。相关研究成果发表于国际学术期刊《物理评论快报》。 此次，中国科大物理学院团队另辟蹊径，将目光投向质量与电子相近、所带电荷量为一个基本电荷三分之二的粒子。在海量宇宙线数据中，科研人员首先从大量质子信号中筛选出电磁型粒子信号，再从以电子、正电子为主的粒子信号中，寻找目标粒子的踪迹。 尽管此次搜寻未发现符合条件的粒子，但科研人员据此首次确定了这一质量范围内目标粒子的通量上限，即单位时间内从特定方向穿过单位面积的粒子数量上限，进一步缩小了这类粒子可能存在的范围。 来源：合肥晚报 记者：卞怡菲 原文链接： https://newspaper.hf365.com/hfwb/pc/content/202612/26/content_585976.html"
-    }
-  ],
+  "generatedAt": "2026-12-29T14:38:25.798Z",
+  "official": [],
   "stats": {
-    "officialItems": 1
-  }
+    "officialItems": 0
+  },
+  "errors": [
+    "official: USTC News: fetch failed",
+    "official: USTC Academic Affairs: fetch failed"
+  ]
 }
